@@ -28,5 +28,6 @@ O projeto foi desenvolvido aplicando:
 
 ---
 
-## 📂 Estrutura do Projeto
+
+
 
